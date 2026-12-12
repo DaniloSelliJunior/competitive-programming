@@ -1,6 +1,6 @@
 # competitive-programming
 
-C++ solutions to [Codeforces](https://codeforces.com/) problems, written during the weekly M@U sessions at UFSCar (a student group that solves contest problems together).
+C++ solutions to [Codeforces](https://codeforces.com/) problems, written during the weekly M@U sessions at UFSCar (a student group that solves contest problems together), and to beecrowd problems from the Algorithm Design and Analysis course.
 
 Each file starts with the full problem statement as a comment, followed by the solution, so a file can be read on its own.
 
@@ -15,6 +15,16 @@ Each file starts with the full problem statement as a comment, followed by the s
 
 Ratings are the ones shown on Codeforces.
 
+## beecrowd: dynamic programming
+
+Statements are in Portuguese, as given in the course.
+
+| Problem | Idea | Time |
+|---|---|---|
+| Baú da Felicidade · [`Bau_da_Felicidade.cpp`](beecrowd/Bau_da_Felicidade.cpp) | Subset sum: find the largest reachable sum `s <= total/2`, the answer is `total - 2s` | O(n · total) |
+| 4145. Subconjuntos Divisíveis (small) · [`4145_Subconjuntos_Divisiveis_Pequenas.cpp`](beecrowd/4145_Subconjuntos_Divisiveis_Pequenas.cpp) | Top-down DP with memoization over (element, sum mod `D`) | O(N · D) |
+| 4146. Subconjuntos Divisíveis (large) · [`4146_Subconjuntos_Divisiveis_Grandes.cpp`](beecrowd/4146_Subconjuntos_Divisiveis_Grandes.cpp) | Bottom-up DP over sum mod `D`, keeping only the previous row | O(N · D) time, O(D) memory |
+
 ## Build and run
 
 ```bash
@@ -22,9 +32,8 @@ g++ -std=c++17 -O2 -o sol codeforces/A_Translation.cpp
 echo -e "code\nedoc" | ./sol   # YES
 ```
 
-Every program reads from standard input and writes to standard output, as Codeforces expects.
+Every program reads from standard input and writes to standard output, as the judges expect.
 
 ## Notes
 
 - The repo is small and just getting started: it grows as I solve more problems.
-- Solutions from the Algorithm Design and Analysis course (beecrowd) are planned but not added yet.
